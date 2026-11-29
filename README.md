@@ -1,4 +1,4 @@
-# poc-nestjs-microservices-kafka
+# nestjs-microservices-kafka
 
 > A polyglot event-driven microservices architecture leveraging NestJS v10 and Apache Kafka (`kafkajs`) to demonstrate hybrid messaging patterns—combining asynchronous event publishing (Fire-and-Forget) with synchronous Request-Response RPC over dedicated reply topics.
 
